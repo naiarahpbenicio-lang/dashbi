@@ -1,0 +1,8 @@
+git init
+git branch -M main
+echo "# Dashboard Hinova" > README.md
+git add README.md
+git commit -m "Initial commit"
+git remote add origin https://github.com/SEU_USUARIO/SEU_REPO.git
+git push -u origin main
+
